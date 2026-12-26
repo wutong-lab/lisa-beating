@@ -1,0 +1,93 @@
+{
+  "search_parameter_keys": [
+    "chirp_mass",
+    "mass_ratio",
+    "spin_1z",
+    "spin_2z",
+    "coalescence_time",
+    "coalescence_phase",
+    "luminosity_distance",
+    "mu_plus",
+    "mu_minus",
+    "Delta_t_lens"
+  ],
+  "injection_parameters": {
+    "chirp_mass": 1655262.2038076792,
+    "mass_ratio": 0.15414493971311757,
+    "spin_1z": 0.874148,
+    "spin_2z": -0.925013,
+    "coalescence_time": 120.0,
+    "coalescence_phase": 0.7225663103256524,
+    "luminosity_distance": 109978.90362593338,
+    "inclination": 0.35,
+    "longitude": 0.7853981633974483,
+    "latitude": 0.2,
+    "psi": 0.4,
+    "mu_plus": 1.5,
+    "mu_minus": 2.5,
+    "Delta_t_lens": 864000.0
+  },
+  "prior_bounds": {
+    "chirp_mass": {
+      "minimum": 1489735.9834269113,
+      "maximum": 1820788.4241884474,
+      "boundary": null
+    },
+    "mass_ratio": {
+      "minimum": 0.14643769272746168,
+      "maximum": 0.16185218669877346,
+      "boundary": null
+    },
+    "spin_1z": {
+      "minimum": -0.99,
+      "maximum": 0.99,
+      "boundary": null
+    },
+    "spin_2z": {
+      "minimum": -0.99,
+      "maximum": 0.99,
+      "boundary": null
+    },
+    "coalescence_time": {
+      "minimum": 119.88,
+      "maximum": 120.11999999999999,
+      "boundary": null
+    },
+    "coalescence_phase": {
+      "minimum": 0,
+      "maximum": 6.283185307179586,
+      "boundary": "periodic"
+    },
+    "luminosity_distance": {
+      "minimum": 87983.1229007467,
+      "maximum": 131974.68435112006,
+      "boundary": null
+    },
+    "mu_plus": {
+      "minimum": 0.1,
+      "maximum": 10.0,
+      "boundary": null
+    },
+    "mu_minus": {
+      "minimum": 0.1,
+      "maximum": 10.0,
+      "boundary": null
+    },
+    "Delta_t_lens": {
+      "minimum": 0.0,
+      "maximum": 1728000.0,
+      "boundary": null
+    }
+  },
+  "likelihood_channels": [
+    "A",
+    "E"
+  ],
+  "noise_seed": 114514,
+  "num_samples": 7013,
+  "archived_run": {
+    "sampler": "nessai",
+    "likelihood_evaluations": 13942415,
+    "sampling_seconds": 135950.455834
+  }
+}
