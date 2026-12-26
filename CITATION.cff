@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper below if you use this analysis."
+title: "LISA beating analysis"
+type: software
+authors:
+  - family-names: Wu
+    given-names: Hengyu
+repository-code: "https://github.com/wutong-lab/lisa-beating"
+preferred-citation:
+  type: article
+  title: "Identification of lensed gravitational-wave beat patterns by LISA"
+  authors:
+    - family-names: Wu
+      given-names: Hengyu
+    - family-names: Liu
+      given-names: Tonghua
+    - family-names: Liao
+      given-names: Kai
+  journal: "Astronomy & Astrophysics"
+  year: 2026
+  volume: 714
+  start: A436
+  doi: "10.1051/0004-6361/202661374"
